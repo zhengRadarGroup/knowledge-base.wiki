@@ -4,4 +4,4 @@
 1. [Installation of ISCE and Mintpy](https://github.com/zhengRadarGroup/knowledge-base/wiki/Installation-of-ISCE-and-Mintpy)
 
 ## Use Pre-installed packages
-1. [Use Pre-installed ISCE and Mintpy](https://github.com/zhengRadarGroup/knowledge-base/wiki/Using-Pre%E2%80%90Installed-ISCE-and-Mintpy)
+1. [Use group resource (Pre-installed ISCE and Mintpy)](https://github.com/zhengRadarGroup/knowledge-base/wiki/Using-Group-Resource-(Pre%E2%80%90Installed-ISCE-and-Mintpy))
