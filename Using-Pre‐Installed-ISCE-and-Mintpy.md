@@ -1,0 +1,3 @@
+# Using Pre-installed ISCE and Mintpy from '/data' directory
+
+To overcome the limitations imposed by OIT team on the total no. of inodes in the home directory, a copy of ISCE and Mintpy is installed locally on the `/data` directory of radar1 and radar2. In addition to reducing the no. of nodes in the `/home` directory, the pre-installed ISCE and Mintpy provide faster computation speed than having ISCE and Mintpy in the `/home` directory.
