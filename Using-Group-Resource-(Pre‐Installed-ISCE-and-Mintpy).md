@@ -34,13 +34,13 @@ fi
 
 Exit your terminal and reopen it. If `(base)` appears in front of your machine name. eg: `(base) netid@radar1:`, it indicates the initialization from step-1 was successful.
 
-### Step-3 Create an alias `load_insar` for easy activation
+### Step-3: Create an alias `load_insar` for easy activation
 
 ```bash
 alias load_insar='conda activate insar; source /data/common-tools/conda-envs/insar/config.rc'
 ```
 
-### Step-4 Test the installation
+### Step-4: Test the installation
 
 If the following commands run successfully, it indicates that the installation was successful
 
