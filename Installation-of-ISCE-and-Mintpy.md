@@ -1,7 +1,7 @@
-# Installation of ISCE and Mintpy in '/home' directory
+# Installation of ISCE and Mintpy
 
 >[!NOTE]
-> Follow these steps if you want to install ISCE and Mintpy in your `/home` directory.
+> Follow these steps only if you want to install ISCE and Mintpy in your `/home` directory.
 
 The following steps are to be followed for the installation of conda version of ISCE-2 and developer version of MintPy. The steps mostly come from [this](https://github.com/yunjunz/conda-envs) original installation guide.
 ## Step 1: Installation of Mamba / Conda
