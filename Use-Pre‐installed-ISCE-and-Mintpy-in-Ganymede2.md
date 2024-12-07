@@ -25,7 +25,7 @@ unset __conda_setup
 
 ### Step-2: Restart your terminal
 
-Exit your terminal and reopen it. If `(base)` appears in front of your machine name. eg: `(base) netid@login-01:`, it indicates the initialization from step-1 was successful.
+Exit your terminal and reopen it. If `(base)` appears in front of your machine name. eg: `(base) [netid@login-01]`, it indicates the initialization from step-1 was successful.
 
 ### Step-3: Create an alias `load_insar` for easy activation
 
