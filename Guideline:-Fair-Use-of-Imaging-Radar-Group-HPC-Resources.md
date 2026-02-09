@@ -54,9 +54,9 @@ Using multiple nodes partially (e.g., less than 32 CPUs per node) is generally a
 ## GPU Usage on g-07-06:  
 Because g-07-06 is both a CPU node and the only GPU node, it requires extra consideration:  
 
-CPU-only jobs may run on g-07-06, but users should prefer c-07-06 or c-07-07 when GPUs are not needed.  
+CPU-only jobs may run on g-07-06, but **users should prefer c-07-06 or c-07-07 when GPUs are not needed**.  
 
-## Memory Usage Across All Three Nodes (Slurm)  
+## Memory Usage Across All Three Nodes  
 Each node has **755 GB** of RAM.  
 
 ### A. Normal Use (Default)  
