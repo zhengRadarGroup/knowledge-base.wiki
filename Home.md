@@ -1,7 +1,7 @@
 # Wiki
 
 ## Lab HPC usage guide
-1.  [Fair Usage of Imaging Radar Group HPC Resources]()
+1.  [Fair Usage of Imaging Radar Group HPC Resources](https://github.com/zhengRadarGroup/knowledge-base/wiki/Guideline:-Fair-Use-of-Imaging-Radar-Group-HPC-Resources)
 
 ## Installation guides
 1. [Installation of ISCE and Mintpy](https://github.com/zhengRadarGroup/knowledge-base/wiki/Installation-of-ISCE-and-Mintpy)
