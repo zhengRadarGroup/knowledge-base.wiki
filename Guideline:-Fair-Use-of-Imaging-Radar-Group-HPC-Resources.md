@@ -14,6 +14,11 @@ Each node has **755 GB** of memory.
 
 All three nodes are shared group resources.  
 
+> [!TIP]
+> Some useful resources for getting started with HPCs:
+> - [UTD HPC Guide](https://docs.circ.utdallas.edu/user-guide/intro-to-hpc/index.html)
+> - [YouTube tutorials on running jobs in SLURM](https://www.youtube.com/playlist?list=PL7kL5D8ITGyUO4_x5EvVmZ6_NBV0RnDF-)
+
 ## Core Best Practice Guidelines:  
 1. Shared access over maximum personal throughput.  
 2. Use what you need: no more, no less.  
@@ -68,10 +73,8 @@ Therefore:
   - The user should notify the #hpc Slack channel in advance, and  
   - Be prepared to yield if another group member has an urgent need for the node.  
 
-## Best Practice Tips  
-
-Users should:  
-
-- Request memory and nodes in a way that reflects their actual usage rather than worst-case scenarios.  
-- Monitor CPU core or memory consumption of their jobs and adjust future requests accordingly.  
-- Cancel or modify jobs that are clearly using far fewer (or far more) CPU cores or memory than requested.  
+> [!IMPORTANT] 
+> For best practice, users are recommended to:
+> - Request memory and nodes in a way that reflects their actual usage rather than worst-case scenarios.  
+> - Monitor CPU core or memory consumption of their jobs and adjust future requests accordingly.  
+> - Cancel or modify jobs that are clearly using far fewer (or far more) CPU cores or memory than requested.  
