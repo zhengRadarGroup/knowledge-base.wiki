@@ -5,7 +5,7 @@
 
 ## Installation guides
 1. [Installation of ISCE and Mintpy](https://github.com/zhengRadarGroup/knowledge-base/wiki/Installation-of-ISCE-and-Mintpy)
-2. [Installation of GMTSAR in UTD HPC (Ganymede2) cluster](https://github.com/zhengRadarGroup/knowledge-base/wiki/Installation-of-GMTSAR-G2)
+2. [Installation of GMTSAR](https://github.com/zhengRadarGroup/knowledge-base/wiki/Installation-of-GMTSAR-G2)
 
 ## Use Pre-installed packages
 1. [Use Pre-installed ISCE and Mintpy in Radar1 & Radar2](https://github.com/zhengRadarGroup/knowledge-base/wiki/Using-Group-Resource-(Pre%E2%80%90Installed-ISCE-and-Mintpy))
