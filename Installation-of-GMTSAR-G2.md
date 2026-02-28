@@ -21,4 +21,16 @@ Check Singularity:
 ```bash
 singularity --version
 
-singularity version xx.xx.xx
+Expected output:
+```
+singularity version X.XX.X
+```
+If not available:
+
+```bash
+module avail singularity
+module load singularity
+singularity --version
+```
+
+Some systems may use `apptainer` instead of `singularity`.
