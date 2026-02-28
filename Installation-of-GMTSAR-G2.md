@@ -20,7 +20,7 @@ This document provides a reproducible workflow to install GMTSAR on the Ganymede
 Check Singularity:
 ```bash
 singularity --version
-
+```
 Expected output:
 ```
 singularity version X.XX.X
