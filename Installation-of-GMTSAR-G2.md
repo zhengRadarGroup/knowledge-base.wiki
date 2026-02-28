@@ -1,6 +1,6 @@
 # Installation of GMTSAR on Ganymede2 (G2)
 
-This document provides a reproducible workflow to install GMTSAR on the Ganymede2 (G2) cluster without sudo privileges. Because G2 is not Ubuntu/Fedora and system packages cannot be installed by users, we build GMTSAR inside a Singularity (Apptainer) container based on Ubuntu, and install it into the user’s home directory.
+This document provides a reproducible workflow to install GMTSAR on the Ganymede2 (G2) cluster without sudo privileges. Because G2 is not Ubuntu/Fedora and system packages cannot be installed by users, we build GMTSAR inside a Singularity (Apptainer) container based on Ubuntu, and install it into the user’s local directory.
 
 ## Summary
 
@@ -8,7 +8,7 @@ This document provides a reproducible workflow to install GMTSAR on the Ganymede
 - Use Singularity to run an Ubuntu 22.04 user-space environment.
 - Install all dependencies inside the container with apt. 
 - Build GMTSAR inside the container.
-- Install GMTSAR to \titan\yzheng folder, then add to PATH.
+- Move the installed GMTSAR SIF to a local directory in \titan\yzheng, then add to PATH.
 - Run GMTSAR through Singularity
 
 
@@ -21,3 +21,4 @@ Check Singularity:
 ```bash
 singularity --version
 
+singularity version xx.xx.xx
