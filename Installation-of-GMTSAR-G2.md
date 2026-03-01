@@ -178,7 +178,7 @@ Use GMTSAR scripts from the container folder `\titan\yzheng\<your_foldername>\co
 ```
 singularity exec --bind "$PWD:$PWD" gmtsar_latest.sif esarp
 ```
-To run the GMTSAR scripts from any folder, add these lines to your `.bashrc` configuration file: 
+To run the GMTSAR scripts from any folder, add these lines to your `~/.bashrc` configuration file: 
 ```
 export GMTSAR_SIF="/titan/yzheng/<your_foldername>/containers/gmtsar_latest.sif"
 export GMTSAR_ORBITS="/titan/yzheng/<your_foldername>/softwares/gmtsar/orbits"
