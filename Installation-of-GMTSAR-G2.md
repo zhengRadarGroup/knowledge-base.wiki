@@ -51,7 +51,7 @@ cd containers
 ### Step 1: Create a Singularity definition file 
 
 Call it `gmtsar_latest.def`. The definition file has to be created inside `\titan\yzheng\<your_foldername>\containers\`. Note: You will have to edit the `orbits` folder mentioned in `line 67`. 
-```bash
+```
 Bootstrap: docker
 From: ubuntu:22.04
 
@@ -140,13 +140,13 @@ From: ubuntu:22.04
 ```
 ### Step 2: Build the image (without sudo)
 The G2 cluster supports remote building. This offloads the build to Sylab Cloud. If you have not setup an account in Sylab Cloud, then run the below `intermediate step` before `Step 2`. 
-```
+```bash
 singularity build --remote gmtsar_latest.sif gmtsar_latest.def
 ```
 
 ### Intermediate Step: Sylab account
 Check remotes & version. 
-```
+```bash
 singularity remote list
 ```
 Output: 
@@ -155,7 +155,7 @@ NAME         URI              DEFAULT?  GLOBAL?  EXCLUSIVE?  SECURE?
 SylabsCloud  cloud.sylabs.io  ✓         ✓                    ✓
 ```
 If you don't see any output, then login to Sylabs Cloud by: 
-```
+```bash
 singularity remote login SylabsCloud
 ```
 If you don't have a Sylabs Cloud account, then follow the steps suggested by the error message. You'll be prompted to authenticate in the browser and paste back a token. (If your cluster has no browser, generate a token on another machine and paste it here.)
@@ -163,19 +163,19 @@ If you don't have a Sylabs Cloud account, then follow the steps suggested by the
 > 
 >  - Go to [https://cloud.sylabs.io/](https://cloud.sylabs.io/) (from any machine), sign in, create a **Personal Access Token**.
 >  - Back on the cluster:
-> ```
+> ```bash
 > export SINGULARITY_TOKEN=<paste_your_token_here>
 > singularity remote login --token $SINGULARITY_TOKEN SylabsCloud
 > ```
 > - Ensure the default is SylabsCloud
-> ```
+> ```bash
 > singularity remote use SylabsCloud
 > ```
 Then run Step 2 (above) to install GMTSAR in the container. 
 
 ### Test 
 Use GMTSAR scripts from the container folder `\titan\yzheng\<your_foldername>\containers\` using: 
-```
+```bash
 singularity exec --bind "$PWD:$PWD" gmtsar_latest.sif esarp
 ```
 To run the GMTSAR scripts from any folder, add these lines to your `~/.bashrc` configuration file: 
@@ -188,11 +188,11 @@ alias gmtsar_shell='singularity exec --bind "$PWD:$PWD" --bind "$GMTSAR_ORBITS:/
 GMTSAR_SIF" bash'
 ```
 Run: 
-```
+```bash
 source ~/.bashrc
 ```
 And test a few GMTSAR scripts by running: 
-```
+```bash
 gmtsar_exec esarp
 ```
 Output: 
@@ -202,7 +202,7 @@ esarp [GMTSAR] - Produce SAR processed image
 Usage: /opt/GMTSAR/bin/esarp filein.PRM fileout.SLC [R4]
 ```
 Try NISAR processing script `p2p_processing_nsr.csh` using: 
-```
+```bash
 gmtsar_exec p2p_processing_nsr.csh
 ```
 Output: 
