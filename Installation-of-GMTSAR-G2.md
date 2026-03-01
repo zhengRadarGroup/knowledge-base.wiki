@@ -154,3 +154,16 @@ Output:
 NAME         URI              DEFAULT?  GLOBAL?  EXCLUSIVE?  SECURE?
 SylabsCloud  cloud.sylabs.io  ✓         ✓                    ✓
 ```
+If you don't see any output, then login to Sylabs Cloud by: 
+```
+singularity remote login SylabsCloud
+```
+If you don't have a Sylabs Cloud account, then follow the steps suggested by the error message. You'll be prompted to authenticate in the browser and paste back a token. (If your cluster has no browser, generate a token on another machine and paste it here.)
+> Non‑interactive alternative (if your shell can’t open a browser):
+> <ul>
+  <li>Go to <https://cloud.sylabs.io/> (from any machine), sign in, create a Personal Access Token.</li>
+  <li>Second item</li>
+  <li>Third item</li>
+  <li>Fourth item</li>
+</ul>
+
