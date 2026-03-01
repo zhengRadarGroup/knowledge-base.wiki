@@ -165,7 +165,58 @@ If you don't have a Sylabs Cloud account, then follow the steps suggested by the
 >  - Back on the cluster:
 > ```
 > export SINGULARITY_TOKEN=<paste_your_token_here>
-> singularity remote login --token $SINGULARITY_TOKEN
+> singularity remote login --token $SINGULARITY_TOKEN SylabsCloud
 > ```
-> 
+> - Ensure the default is SylabsCloud
+> ```
+> singularity remote use SylabsCloud
+> ```
+Then run Step 2 (above) to install GMTSAR in the container. 
 
+### Test 
+Use GMTSAR scripts from the container folder `\titan\yzheng\<your_foldername>\containers\` using: 
+```
+singularity exec --bind "$PWD:$PWD" gmtsar_latest.sif esarp
+```
+To run the GMTSAR scripts from any folder, add these lines to your `.bashrc` configuration file: 
+```
+export GMTSAR_SIF="/titan/yzheng/<your_foldername>/containers/gmtsar_latest.sif"
+export GMTSAR_ORBITS="/titan/yzheng/<your_foldername>/softwares/gmtsar/orbits"
+alias gmtsar_exec='singularity exec --bind "$PWD:$PWD" --bind "$GMTSAR_ORBITS:/orbits" "$G
+MTSAR_SIF"'
+alias gmtsar_shell='singularity exec --bind "$PWD:$PWD" --bind "$GMTSAR_ORBITS:/orbits" "$
+GMTSAR_SIF" bash'
+```
+Run: 
+```
+source ~/.bashrc
+```
+And test a few GMTSAR scripts by running: 
+```
+gmtsar_exec esarp
+```
+Output: 
+```
+esarp [GMTSAR] - Produce SAR processed image
+
+Usage: /opt/GMTSAR/bin/esarp filein.PRM fileout.SLC [R4]
+```
+Try NISAR processing script `p2p_processing_nsr.csh` using: 
+```
+gmtsar_exec p2p_processing_nsr.csh
+```
+Output: 
+```
+Usage: p2p_processing.csh SAT master_image aligned_image [configuration_file]
+
+Example: p2p_processing.csh ALOS IMG-HH-ALPSRP055750660-H1.0__A IMG-HH-ALPSRP049040660-H1.0__A [config.alos.txt]
+
+    Put the data and orbit files in the raw folder, put DEM in the topo folder
+    The SAT needs to be specified, choices with in ERS, ENVI, ALOS, ALOS_SLC, ALOS2, ALOS2_SCAN, ALOS4
+    S1_STRIP, S1_TOPS, ENVI_SLC, CSK_RAW, CSK_SLC, CSG, TSX, RS2, GF3, LT1 NSR_A NSR_B
+
+    Make sure the files from the same date have the same stem, e.g. aaaa.tif aaaa.xml aaaa.cos aaaa.EOF, etc
+
+    If the configuration file is left blank, the program will generate one
+    with default parameters
+```
