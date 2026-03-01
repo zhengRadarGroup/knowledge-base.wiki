@@ -161,12 +161,11 @@ singularity remote login SylabsCloud
 If you don't have a Sylabs Cloud account, then follow the steps suggested by the error message. You'll be prompted to authenticate in the browser and paste back a token. (If your cluster has no browser, generate a token on another machine and paste it here.)
 > Non‑interactive alternative (if your shell can’t open a browser):
 > <ul>
->  <li>Go to <https://cloud.sylabs.io/> (from any machine), sign in, create a Personal Access Token.</li>
->  <li>Back on the cluster:
-> ```
+>  <li>Go to [https://cloud.sylabs.io/](https://cloud.sylabs.io/) (from any machine), sign in, create a Personal Access Token.</li>
+>  <li>Back on the cluster:</li>
+```
 export SINGULARITY_TOKEN=<paste_your_token_here>
 singularity remote login --token $SINGULARITY_TOKEN
 ```
-> </li>
 > </ul>
 
