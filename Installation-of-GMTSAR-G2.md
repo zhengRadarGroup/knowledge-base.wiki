@@ -37,7 +37,7 @@ Some systems may use `apptainer` instead of `singularity`.
 
 ---
 
-# 2. Directory Setup
+## Directory Setup
 
 We are going to create the containers in the lab's storage space "\titan\yzheng". So edit the following lines accordingly.  
 ```bash
@@ -137,4 +137,9 @@ From: ubuntu:22.04
 %runscript
     # Allow: singularity run image.sif <command> [args...]
     exec "$@"
+```
+### Step 2: Build the image (without sudo)
+The G2 cluster supports remote building. This offloads the build to Sylab Cloud. If you have not setup an account in Sylab Cloud, then run the below `intermediate step` before `Step 2`. 
+```
+singularity build --remote gmtsar_latest.sif gmtsar_latest.def
 ```
