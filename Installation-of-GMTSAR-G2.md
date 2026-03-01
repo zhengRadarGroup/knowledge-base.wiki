@@ -163,9 +163,10 @@ If you don't have a Sylabs Cloud account, then follow the steps suggested by the
 > <ul>
 >  <li>Go to <https://cloud.sylabs.io/> (from any machine), sign in, create a Personal Access Token.</li>
 >  <li>Back on the cluster:
-```
-export SINGULARITY_TOKEN=<paste_your_token_here>
-singularity remote login --token $SINGULARITY_TOKEN
-```</li>
-</ul>
+> ```
+> export SINGULARITY_TOKEN=<paste_your_token_here>
+> singularity remote login --token $SINGULARITY_TOKEN
+> ```
+> </li>
+> </ul>
 
