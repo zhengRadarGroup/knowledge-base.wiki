@@ -143,3 +143,14 @@ The G2 cluster supports remote building. This offloads the build to Sylab Cloud.
 ```
 singularity build --remote gmtsar_latest.sif gmtsar_latest.def
 ```
+
+### Intermediate Step: Sylab account
+Check remotes & version. 
+```
+singularity remote list
+```
+Output: 
+```
+NAME         URI              DEFAULT?  GLOBAL?  EXCLUSIVE?  SECURE?
+SylabsCloud  cloud.sylabs.io  ✓         ✓                    ✓
+```
