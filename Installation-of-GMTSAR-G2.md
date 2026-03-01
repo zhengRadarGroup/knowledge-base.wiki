@@ -50,7 +50,7 @@ cd containers
 
 ### Step 1: Create a Singularity definition file 
 
-Call it `gmtsar_latest.def`. The definition file has to be created inside `\titan\yzheng\<your foldername>\containers\`. 
+Call it `gmtsar_latest.def`. The definition file has to be created inside `\titan\yzheng\<your foldername>\containers\`. Note: You will have to edit the `orbits` folder mentioned in `line 67`. 
 ```bash
 Bootstrap: docker
 From: ubuntu:22.04
