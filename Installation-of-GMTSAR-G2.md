@@ -41,7 +41,7 @@ Some systems may use `apptainer` instead of `singularity`.
 
 We are going to create the containers in the lab's storage space "\titan\yzheng". So edit the following lines accordingly.  
 ```bash
-cd \titan\yzheng\<your foldername>
+cd \titan\yzheng\<your_foldername>
 mkdir -p containers
 cd containers
 ```
@@ -50,7 +50,7 @@ cd containers
 
 ### Step 1: Create a Singularity definition file 
 
-Call it `gmtsar_latest.def`. The definition file has to be created inside `\titan\yzheng\<your foldername>\containers\`. Note: You will have to edit the `orbits` folder mentioned in `line 67`. 
+Call it `gmtsar_latest.def`. The definition file has to be created inside `\titan\yzheng\<your_foldername>\containers\`. Note: You will have to edit the `orbits` folder mentioned in `line 67`. 
 ```bash
 Bootstrap: docker
 From: ubuntu:22.04
@@ -162,8 +162,10 @@ If you don't have a Sylabs Cloud account, then follow the steps suggested by the
 > Non‑interactive alternative (if your shell can’t open a browser):
 > <ul>
 >  <li>Go to <https://cloud.sylabs.io/> (from any machine), sign in, create a Personal Access Token.</li>
-  <li>Second item</li>
-  <li>Third item</li>
-  <li>Fourth item</li>
+>  <li>Back on the cluster:
+```
+export SINGULARITY_TOKEN=<paste_your_token_here>
+singularity remote login --token $SINGULARITY_TOKEN
+```</li>
 </ul>
 
